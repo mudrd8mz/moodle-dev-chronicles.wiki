@@ -7,4 +7,3 @@ This is an attempt to document certain areas of the Moodle code in a way that ex
 * Book One: [[OutputtingHTML]] (work in progress)
 * Book Two: [[RolesAndPermissions]]
 * Book Three: [[DatabaseStorageAndXMLDB]]
-* 
