@@ -17,29 +17,29 @@ for when to use which helper follows:
 
                               +--------------+
                            No |  Should it   | Yes
-                     +--------| support HTML |--------+
-                     |        +--------------+        |
-                     |                                |
-                     v                                v
-           +--------------------+              +-----------------+
-           |  Should it support |              | Does it contain | Yes
-        No | multi-language and | Yes          |  user content?  |---+
-       +---|   other filters?   |---+          +-----------------+   |
-       |   +--------------------+   |           No |                 |
-       |                            |              |                 |
-       v                            v              v                 v
-    +-----+           +-----------------+    +--------+      +-------------+
-    | s() |           | format_string() |    | echo() |      |  Should it  |
-    +-----+           +-----------------+    +--------+      | support JS? |
-    HTML tags         Activity titles,       Help strings    +-------------+
-    attributes        forum post subjects,                     |         |
-                      book chapter titles                   No |     Yes |
-                                                               |         |
-                                                               v         v
-                                                   +---------------+  +---------------+
-                                                   | format_text() |  | format_text() |
-                                                   | noclean=false |  | noclean=true  |
-                                                   +---------------+  +---------------+
-                                                   Forum post         Page recourse
-                                                   content            content, activity
-                                                                      descriptions
+                     +--------| support HTML |-------+
+                     |        +--------------+       |
+                     |                               |
+                     v                               v
+           +--------------------+             +-----------------+
+           |  Should it support |             | Does it contain |
+        No | multi-language and | Yes         |  user content?  |
+       +---|   other filters?   |---+         +-----------------+
+       |   +--------------------+   |        No |             | Yes
+       |                            |           |             |
+       v                            v           v             v
+    +-----+           +-----------------+   +--------+      +-------------+
+    | s() |           | format_string() |   | echo() |      |  Should it  |
+    +-----+           +-----------------+   +--------+      | support JS? |
+    HTML tags         Activity titles,      Help strings    +-------------+
+    attributes        forum post subjects,                    |         |
+                      book chapter titles                  No |     Yes |
+                                                              |         |
+                                                              v         v
+                                                  +---------------+  +---------------+
+                                                  | format_text() |  | format_text() |
+                                                  | noclean=false |  | noclean=true  |
+                                                  +---------------+  +---------------+
+                                                  Forum post         Page recourse
+                                                  content            content, activity
+                                                                     descriptions
